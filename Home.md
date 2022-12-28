@@ -1,1 +1,1 @@
-Welcome to the idea-javadocs2 wiki!
+文档迁移 https://doc.sgota.com/docs/category/idea-javadoc2
