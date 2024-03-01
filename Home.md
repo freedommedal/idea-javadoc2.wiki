@@ -1,1 +1,1 @@
-文档迁移 https://doc.sgota.com/docs/idea-javadoc2/
+文档迁移 https://sgota.com/docs/project/idea-javadoc2/
